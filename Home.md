@@ -5,7 +5,7 @@ La solution Confort de Lecture apporte une réponse parfaitement adaptée aux si
 Elle a été conçue et développée grâce à un partenariat entre l'association Handicapzéro et la société aYaline.
 
 ## Visitez:
-- [Page Google Plus CDL](https://plus.google.com/103614147592864703282)
+- [Page Google Plus CDL](http://google.com/+ConfortdelectureOrg)
 - [Site officiel CDL](http://www.confortdelecture.org)
 - [Site officiel Handicapzéro](http://www.handicapzero.org)
 - [Site officiel aYaline](http://www.ayaline.com)
